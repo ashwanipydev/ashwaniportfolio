@@ -20,7 +20,9 @@ const Navbar = () => {
         { name: "About", href: "#about" },
         { name: "Skills", href: "#skills" },
         { name: "Projects", href: "#projects" },
+        { name: "Tech Stack", href: "#tech-stack" },
         { name: "Roadmap", href: "#roadmap" },
+        { name: "Philosophy", href: "#philosophy" },
         { name: "Contact", href: "#contact" },
     ];
 
