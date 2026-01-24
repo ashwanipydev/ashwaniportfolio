@@ -22,29 +22,25 @@ export default function Home() {
         <div className="grid md:grid-cols-3 gap-12">
           <div className="md:col-span-2 space-y-6 text-muted text-lg">
             <p>
-              I am a <span className="text-accent">DevOps Engineer</span> with a strong foundation in backend engineering.
-              My journey began with building robust microservices, which naturally evolved
-              into a passion for the infrastructure that powers them.
+              Hi! I&apos;m Ashwani, a <span className="text-accent">DevOps Engineer</span> passionate about building reliable infrastructure
+              and streamlining deployment pipelines. With a background in backend development, I understand both sides of the
+              infrastructure challenge and love solving complex problems at scale.
             </p>
             <p>
-              I specialize in <span className="text-accent">automation</span>,
-              <span className="text-accent">cloud-native architectures</span>, and
-              <span className="text-accent">continuous delivery</span>. My goal is to create
-              systems that are not just scalable, but also resilient and observable.
+              I'm driven by the intersection of <span className="text-accent">automation</span>, <span className="text-accent">reliability</span>, and
+              <span className="text-accent">observability</span>. Whether it's orchestrating containers, managing infrastructure as code,
+              or designing CI/CD workflows, I enjoy creating systems that empower teams to ship faster and with confidence.
             </p>
             <p>
-              Currently, I&apos;m focused on mastering <span className="text-secondary font-bold">Kubernetes</span> and
-              <span className="text-secondary font-bold">IaC</span> tools like Terraform to further enhance my
-              infrastructure automation capabilities.
+              When I&apos;m not building infrastructure, you can find me exploring new DevOps practices, contributing to open source,
+              or sharing knowledge with the community. Let&apos;s connect if you&apos;re interested in discussing anything related to cloud,
+              containers, or infrastructure automation!
             </p>
           </div>
           <div className="relative group mx-auto md:mx-0 max-w-[300px] w-full">
             <div className="absolute inset-0 border-2 border-accent rounded translate-x-4 translate-y-4 -z-10 group-hover:translate-x-2 group-hover:translate-y-2 transition-all" />
             <div className="aspect-square bg-accent/20 rounded overflow-hidden flex items-center justify-center border border-accent/30 backdrop-blur-sm">
-              <div className="text-accent/50 text-center p-6">
-                <img src="../../assets/ashwani.png" alt="Ashwani Pandey" className="w-full h-full object-cover" />
-                <p className="text-xs italic mt-2">Ashwani Pandey</p>
-              </div>
+              <img src="/ashwani.png" alt="Ashwani Pandey" className="w-full h-full object-cover" />
             </div>
           </div>
         </div>
