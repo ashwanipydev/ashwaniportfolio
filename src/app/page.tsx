@@ -27,8 +27,8 @@ export default function Home() {
               infrastructure challenge and love solving complex problems at scale.
             </p>
             <p>
-              I'm driven by the intersection of <span className="text-accent">automation</span>, <span className="text-accent">reliability</span>, and
-              <span className="text-accent">observability</span>. Whether it's orchestrating containers, managing infrastructure as code,
+              I&apos;m driven by the intersection of <span className="text-accent">automation</span>, <span className="text-accent">reliability</span>, and
+              <span className="text-accent">observability</span>. Whether it&apos;s orchestrating containers, managing infrastructure as code,
               or designing CI/CD workflows, I enjoy creating systems that empower teams to ship faster and with confidence.
             </p>
             <p>

@@ -101,7 +101,7 @@ const DevOpsPhilosophy = () => {
       {/* Core Quote */}
       <div className="mb-12 p-8 bg-accent/5 border-l-4 border-accent rounded">
         <p className="text-lg text-muted italic font-light">
-          "DevOps is not a role, it's a mindset."
+          &quot;DevOps is not a role, it&apos;s a mindset.&quot;
         </p>
         <p className="text-accent font-mono text-sm mt-4">
           Infrastructure should be predictable, automated, observable, secure,
